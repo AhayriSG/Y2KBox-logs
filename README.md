@@ -6,7 +6,7 @@ It is separate from the [Y2KBox source repository](https://github.com/AhayriSG/Y
 
 ## Historical captures
 
-The `old/` directory is a historical archive of captures collected before this repository was created. Its contents are intentionally kept as they were, including their existing filenames and directory layout. They have not been sorted or renamed.
+The `old/` directory is for the existing contents of `Y2KBox/logs/captures`. Those files are being moved as-is, with their original filenames and directory layout. They are intentionally not being sorted or renamed.
 
 ## New investigations
 
