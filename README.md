@@ -10,7 +10,7 @@ The `old/` directory is for the existing contents of `Y2KBox/logs/captures`. The
 
 ## New investigations
 
-Add new captures in a directory named after the game or application, with a subdirectory for the issue or investigation when useful. Keep the original filenames where they help identify a capture.
+Store new captures under a top-level directory named after the game or application. When organizing evidence for a particular issue or investigation, use a descriptive subdirectory beneath that game/application directory. Keep the original filenames where they help identify a capture.
 
 For example:
 
@@ -22,7 +22,7 @@ Game-Name/
     └── logs/
 ```
 
-Add a short README when the evidence needs context: Y2KBox build, guest configuration, game version, reproduction steps, and what each file shows.
+Add a short README alongside the captures when context is useful. Record the exact Y2KBox commit (full or short SHA), guest configuration, game version, reproduction steps, and what each file shows. This makes it clear which Y2KBox build produced the evidence.
 
 Screenshots captured from OBS recordings belong here. The OBS video recordings themselves are not part of this archive.
 
