@@ -1,0 +1,317 @@
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0x804d7000 size=0x00216e80 name=ntoskrnl.exe
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0x806ee000 size=0x00020300 name=hal.dll
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7987000 size=0x00002000 name=KDCOM.DLL
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7897000 size=0x00003000 name=BOOTVID.dll
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf75b0000 size=0x00026000 name=d347bus.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7582000 size=0x0002e000 name=ACPI.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7989000 size=0x00002000 name=WMILIB.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7571000 size=0x00011000 name=pci.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf75f7000 size=0x0000a000 name=isapnp.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf798b000 size=0x00002000 name=intelide.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7707000 size=0x00007000 name=PCIIDEX.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7607000 size=0x0000b000 name=MountMgr.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf74b2000 size=0x0001f000 name=ftdisk.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf798d000 size=0x00002000 name=dmload.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf748c000 size=0x00026000 name=dmio.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf770f000 size=0x00005000 name=PartMgr.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7617000 size=0x0000d000 name=VolSnap.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7474000 size=0x00018000 name=         
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7627000 size=0x0000a000 name=viostor.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf745c000 size=0x00018000 name=SCSIPORT.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf798f000 size=0x00002000 name=d347prt.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7637000 size=0x00009000 name=disk.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7647000 size=0x0000d000 name=CLASSPNP.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf743c000 size=0x00020000 name=fltMgr.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf742a000 size=0x00012000 name=sr.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7413000 size=0x00017000 name=KSecDD.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7b52000 size=0x0008d000 name=Ntfs.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf786a000 size=0x0002d000 name=NDIS.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7850000 size=0x0001a000 name=Mup.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbaf2e000 size=0x0000d000 name=i8042prt.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf773f000 size=0x00007000 name=kbdclass.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7747000 size=0x00006000 name=mouclass.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf774f000 size=0x00007000 name=fdc.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5489000 size=0x00014000 name=parport.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbaf1e000 size=0x00010000 name=serial.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb6930000 size=0x00004000 name=serenum.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbaf0e000 size=0x00010000 name=cdrom.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbaefe000 size=0x0000f000 name=redbook.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5466000 size=0x00023000 name=ks.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9768000 size=0x00010000 name=vmx_svga.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5452000 size=0x00014000 name=VIDEOPRT.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb543a000 size=0x00018000 name=ac97intc.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5416000 size=0x00024000 name=portcls.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9758000 size=0x0000f000 name=drmk.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5400000 size=0x00016000 name=netkvm.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9748000 size=0x0000a000 name=intelppm.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5cc4000 size=0x00001000 name=audstub.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9738000 size=0x0000d000 name=rasl2tp.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb692c000 size=0x00003000 name=ndistapi.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb53e9000 size=0x00017000 name=ndiswan.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9728000 size=0x0000b000 name=raspppoe.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9718000 size=0x0000c000 name=raspptp.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7757000 size=0x00005000 name=TDI.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb53d8000 size=0x00011000 name=psched.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9708000 size=0x00009000 name=msgpc.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf775f000 size=0x00005000 name=ptilink.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7767000 size=0x00005000 name=raspti.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb53a8000 size=0x00030000 name=rdpdr.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb96f8000 size=0x0000a000 name=termdd.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79a3000 size=0x00002000 name=swenum.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb534a000 size=0x0005e000 name=update.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb6617000 size=0x00004000 name=mssmbios.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb96e8000 size=0x0000a000 name=NDProxy.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf776f000 size=0x00005000 name=flpydisk.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79a5000 size=0x00002000 name=Fs_Rec.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb588f000 size=0x00001000 name=Null.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79a7000 size=0x00002000 name=Beep.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb64a0000 size=0x00006000 name=vga.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79a9000 size=0x00002000 name=mnmdd.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79ab000 size=0x00002000 name=RDPCDD.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb6498000 size=0x00005000 name=Msfs.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb6490000 size=0x00008000 name=Npfs.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb5685000 size=0x00003000 name=rasacd.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xad117000 size=0x00013000 name=ipsec.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xad0be000 size=0x00059000 name=tcpip.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xad096000 size=0x00028000 name=netbt.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xad074000 size=0x00022000 name=afd.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb8fca000 size=0x00009000 name=netbios.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xad049000 size=0x0002b000 name=rdbss.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xacfd9000 size=0x00070000 name=mrxsmb.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb57eb000 size=0x0000b000 name=Fips.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xacfb3000 size=0x00026000 name=ipnat.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb57cb000 size=0x00010000 name=Cdfs.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb57bb000 size=0x00009000 name=wanarp.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbaff8000 size=0x00004000 name=dump_diskdump.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb57ab000 size=0x0000a000 name=dump_viostor.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbf800000 size=0x001c3000 name=win32k.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb9f6a000 size=0x00003000 name=Dxapi.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb6488000 size=0x00005000 name=watchdog.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbf9c3000 size=0x00012000 name=dxg.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb8d1e000 size=0x00001000 name=dxgthk.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xbf9d5000 size=0x001cc000 name=vmx_fb.dll
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb642e000 size=0x00004000 name=ndisuio.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xace4f000 size=0x00024000 name=Fastfat.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xace3a000 size=0x00015000 name=wdmaud.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf7551000 size=0x0000f000 name=sysaudio.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xacc27000 size=0x0002d000 name=mrxdav.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79ff000 size=0x00002000 name=ParVdm.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xacbad000 size=0x00052000 name=srv.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xac98c000 size=0x00041000 name=HTTP.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xac7a9000 size=0x0002b000 name=kmixer.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xac798000 size=0x00011000 name=Udfs.SYS
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xf79eb000 size=0x00002000 name=splitter.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xac775000 size=0x00023000 name=aec.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb8fba000 size=0x0000e000 name=swmidi.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xba82c000 size=0x0000d000 name=DMusic.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0xb8faa000 size=0x0000a000 name=secdrv.sys
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod base=0x7c8f0000 size=0x000ae000 name=ntdll.dll
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe] kmod-map count=108 emitted=108 truncated=0 status=0x00000000
+[pid=1384 exe=NFSHP2.exe] D3D8-CAPS hr=0x00000000 dev=0x0819aef0 pmisc=0x001208f2 raster=0x00726191 shade=0x00084208 texop=0x03ffffff fvf=0x00180008 vp=0x0000003b lights=8 blend=4 blendIdx=0 vsVer=0xfffe0101 maxVsC=96 psVer=0xffff0104
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704] CreateDevice(d3d8) adapter=0 type=1 behavior=0x00000080 size=640x480 fmt=23 win=0 sw=1 pi=0x00000001 cycles=643751275 hr=0x00000000 hooks=ok
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=0] CreateDevice cycles=643751275 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x157278
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704] CreateDevice(d3d8) adapter=0 type=1 behavior=0x00000080 size=800x600 fmt=21 win=0 sw=1 pi=0x80000000 cycles=294521058 hr=0x00000000 hooks=ok
+[pid=1384 exe=NFSHP2.exe frame=0] SetMaterial #1 hr=0x00000000 d=0,0,0,0 a=0.3333,0.3333,0.3333,0.3333 s=0,0,0,0 e=0,0,0,0 p=0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=1] hook_D8Present cycles=15246972 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x154cd8,NFSHP2.exe+0xd61fc,NFSHP2.exe+0x1367cd
+[pid=1384 exe=NFSHP2.exe] CreateVS #1 hr=0x00000000 h=0x00000003 usage=0x0 decl_dw=4 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=1] hook_D8SetTexture cycles=22550892 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x166b30
+[pid=1384 exe=NFSHP2.exe] CreateVS #2 hr=0x00000000 h=0x00000005 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #3 hr=0x00000000 h=0x00000007 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #4 hr=0x00000000 h=0x00000009 usage=0x0 decl_dw=4 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #5 hr=0x00000000 h=0x0000000b usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #6 hr=0x00000000 h=0x0000000d usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #7 hr=0x00000000 h=0x0000000f usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #8 hr=0x00000000 h=0x00000011 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #9 hr=0x00000000 h=0x00000013 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #10 hr=0x00000000 h=0x00000015 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #11 hr=0x00000000 h=0x00000017 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #12 hr=0x00000000 h=0x00000019 usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #13 hr=0x00000000 h=0x0000001b usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #14 hr=0x00000000 h=0x0000001d usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #15 hr=0x00000000 h=0x0000001f usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #16 hr=0x00000000 h=0x00000021 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #17 hr=0x00000000 h=0x00000023 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #18 hr=0x00000000 h=0x00000025 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #19 hr=0x00000000 h=0x00000027 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #20 hr=0x00000000 h=0x00000029 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #21 hr=0x00000000 h=0x0000002b usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #22 hr=0x00000000 h=0x0000002d usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #23 hr=0x00000000 h=0x0000002f usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #24 hr=0x00000000 h=0x00000031 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #25 hr=0x00000000 h=0x00000033 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #26 hr=0x00000000 h=0x00000035 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #27 hr=0x00000000 h=0x00000037 usage=0x0 decl_dw=4 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #28 hr=0x00000000 h=0x00000039 usage=0x0 decl_dw=6 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #29 hr=0x00000000 h=0x0000003b usage=0x0 decl_dw=5 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #30 hr=0x00000000 h=0x0000003d usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #31 hr=0x00000000 h=0x0000003f usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 exe=NFSHP2.exe] CreateVS #32 hr=0x00000000 h=0x00000041 usage=0x0 decl_dw=7 const_ops=0 c0=0+0(0,0,0,0) func0=0xfffe0101
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=1] hook_D8DrawPrimitiveUP cycles=5358910 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=2] hook_D8Present cycles=26474214 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0xcef1b,NFSHP2.exe+0x1353c3
+[pid=1384 exe=NFSHP2.exe frame=2] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 exe=NFSHP2.exe frame=60] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 exe=NFSHP2.exe frame=300] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 exe=NFSHP2.exe frame=1200] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=1929] hook_D8Present cycles=35939046 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0xcef1b,NFSHP2.exe+0x1353c3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=1982] hook_D8DrawPrimitiveUP cycles=5446428 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=3198] hook_D8Present cycles=14348724 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0xcef1b,NFSHP2.exe+0x1353c3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=3198] hook_D8DrawPrimitiveUP cycles=8905338 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a
+[pid=1384 exe=NFSHP2.exe frame=3600] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4959] hook_D8CreateTexture cycles=29791398 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x1535b4,NFSHP2.exe+0x6a89e,NFSHP2.exe+0x6a5b4
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4959] hook_D8DrawPrimitiveUP cycles=49059777 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4959] hook_D8DrawIndexedPrimitiveUP cycles=34479490 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4974] hook_D8Present cycles=6964912 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4976] hook_D8DrawIndexedPrimitiveUP cycles=5902962 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=4982] hook_D8DrawPrimitiveUP cycles=5467703 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=5489] hook_D8DrawIndexedPrimitiveUP cycles=6209053 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=5494] hook_D8Present cycles=6212817 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=5648] hook_D8DrawPrimitiveUP cycles=5698622 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=6455] hook_D8Present cycles=6469027 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=6462] hook_D8DrawIndexedPrimitiveUP cycles=6007112 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=7265] hook_D8DrawPrimitiveUP cycles=9342781 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=7413] hook_D8Present cycles=6332742 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=7417] hook_D8DrawIndexedPrimitiveUP cycles=6899549 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=7445] hook_D8DrawPrimitiveUP cycles=8166035 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=8355] hook_D8DrawIndexedPrimitiveUP cycles=6970626 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=8362] hook_D8Present cycles=7517909 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=8411] hook_D8DrawPrimitiveUP cycles=9771314 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 exe=NFSHP2.exe frame=9000] D3D8-STATE-SNAP setmat=1(nz=1,fail=0) cvs=79 vsc=0(mat=0,mat_nz=0,fail=0) sb=0 vs=0x00000142 ranges=[] getMat(hr=0x00000000 d=0,0,0,0 a=0.333,0.333,0.333,0.333 s=0,0,0,0 p=0) getC72..75(hr=0x00000000 c72=0,0,0,0 c73=0,0,0,0 c74=0,0,0,0 c75=0,0,0,0)
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=9295] hook_D8DrawIndexedPrimitiveUP cycles=8880497 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=9300] hook_D8DrawPrimitiveUP cycles=7485931 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=9308] hook_D8Present cycles=8037705 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=9863] hook_D8CreateVB cycles=7123448 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160d32,NFSHP2.exe+0xcefa4,NFSHP2.exe+0x1353c3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=11270] hook_D8Present cycles=6645983 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0xcefa4,NFSHP2.exe+0x1353c3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=11308] hook_D8DrawPrimitiveUP cycles=5059546 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=13131] hook_D8Present cycles=24042330 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0xcefa4,NFSHP2.exe+0x1353c3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=13182] hook_D8DrawPrimitiveUP cycles=5254236 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=13590] hook_D8DrawIndexedPrimitiveUP cycles=7711275 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14005] hook_D8SetTexture cycles=14496417 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x151231,NFSHP2.exe+0x62db4,NFSHP2.exe+0x193dad
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14026] hook_D8Present cycles=12067867 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14027] hook_D8DrawIndexedPrimitiveUP cycles=5199811 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14034] hook_D8DrawPrimitiveUP cycles=5001280 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x63128,NFSHP2.exe+0x66c8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14166] hook_D8Present cycles=6260649 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14166] hook_D8DrawIndexedPrimitiveUP cycles=5882485 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14170] hook_D8DrawPrimitiveUP cycles=5387926 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x63128,NFSHP2.exe+0x66c8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14240] hook_D8DrawPrimitiveUP cycles=5632614 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14241] hook_D8CreateVB cycles=16145103 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160d32
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14245] hook_D8Present cycles=7480239 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14248] hook_D8DrawIndexedPrimitiveUP cycles=5312073 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14257] hook_D8Present cycles=6815913 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14279] hook_D8DrawIndexedPrimitiveUP cycles=6352281 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14307] hook_D8DrawPrimitiveUP cycles=5286099 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14311] hook_D8Present cycles=6410508 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14324] hook_D8DrawIndexedPrimitiveUP cycles=5361818 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14374] hook_D8Present cycles=6463217 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14374] hook_D8DrawIndexedPrimitiveUP cycles=6487553 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14411] hook_D8Present cycles=5773755 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14413] hook_D8DrawIndexedPrimitiveUP cycles=7774007 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14438] hook_D8CreateVB cycles=5186708 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160d32
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14441] hook_D8CreateIB cycles=5347836 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x1619e6
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14447] hook_D8DrawIndexedPrimitiveUP cycles=6982229 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14455] hook_D8Present cycles=5893875 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14470] hook_IB8Lock cycles=5560288 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3daad,d3d8.dll+0x3e5de,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14511] hook_IB8Lock cycles=5327595 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3daad,d3d8.dll+0x3e5de,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14511] hook_D8DrawIndexedPrimitiveUP cycles=8931624 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14512] hook_D8Present cycles=9582390 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14520] hook_D8CreateIB cycles=8448024 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x1619e6
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14551] hook_D8DrawPrimitiveUP cycles=7077564 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14656] hook_D8DrawIndexedPrimitiveUP cycles=6522126 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14673] hook_D8Present cycles=9728550 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14680] hook_D8DrawPrimitiveUP cycles=5223929 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14697] hook_IB8Lock cycles=5626491 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3daad,d3d8.dll+0x3e5de,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14760] hook_D8DrawIndexedPrimitive cycles=8096770 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x37047,NFSHP2.exe+0x38f6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14764] hook_D8DrawIndexedPrimitive cycles=13541268 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x37fb4,NFSHP2.exe+0x39097
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14768] hook_D8DrawPrimitiveUP cycles=7235124 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14769] hook_D8DrawIndexedPrimitiveUP cycles=6201702 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14801] hook_D8Present cycles=5033886 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14820] hook_IB8Lock cycles=5598684 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14830] hook_D8DrawIndexedPrimitiveUP cycles=7649265 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14832] hook_D8Present cycles=6650631 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14834] hook_IB8Lock cycles=7562841 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14836] hook_D8DrawIndexedPrimitive cycles=7564009 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x370c0,NFSHP2.exe+0x39035
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14842] hook_D8DrawPrimitiveUP cycles=6144836 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x19427e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14894] hook_D8DrawIndexedPrimitiveUP cycles=7568067 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14895] hook_D8DrawPrimitiveUP cycles=6626022 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14902] hook_D8DrawIndexedPrimitive cycles=5428800 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14928] hook_VB8Lock cycles=8090745 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x16102d
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14938] hook_D8Present cycles=5669508 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14938] hook_D8DrawIndexedPrimitiveUP cycles=8854248 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14949] hook_VB8Lock cycles=9334026 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14955] hook_D8DrawIndexedPrimitive cycles=11367544 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14963] hook_D8DrawPrimitiveUP cycles=9040902 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14978] hook_IB8Lock cycles=6088485 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14984] hook_D8DrawIndexedPrimitive cycles=8696571 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=14984] hook_D8DrawPrimitiveUP cycles=9514284 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15000] hook_D8DrawIndexedPrimitiveUP cycles=9094098 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15010] hook_D8Present cycles=9531229 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15014] hook_IB8Lock cycles=7646399 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15016] hook_VB8Lock cycles=6176371 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15023] hook_D8DrawPrimitiveUP cycles=6835959 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15024] hook_D8DrawIndexedPrimitiveUP cycles=11937452 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15035] hook_D8DrawIndexedPrimitive cycles=5514900 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x370c0,NFSHP2.exe+0x39035
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15036] hook_VB8Lock cycles=8399176 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15043] hook_IB8Lock cycles=5886151 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15069] hook_D8DrawIndexedPrimitive cycles=16232756 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3744f,NFSHP2.exe+0x390f0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15078] hook_D8DrawIndexedPrimitiveUP cycles=6957405 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15080] hook_IB8Lock cycles=8190253 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15083] hook_D8Present cycles=9285237 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15099] hook_VB8Lock cycles=8541897 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15100] hook_D8DrawPrimitiveUP cycles=9567285 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15109] hook_D8DrawIndexedPrimitiveUP cycles=16784391 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15111] hook_D8DrawPrimitiveUP cycles=5146440 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x1d461,NFSHP2.exe+0xd6fc3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15112] hook_D8DrawIndexedPrimitive cycles=11353992 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15117] hook_D8BeginScene cycles=6043440 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x14da63,NFSHP2.exe+0x140009,NFSHP2.exe+0x31a6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15131] hook_D8Present cycles=6881043 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15152] hook_D8BeginScene cycles=15599727 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x14da63,NFSHP2.exe+0x140009,NFSHP2.exe+0x31a6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15152] hook_VB8Lock cycles=5708510 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15152] hook_D8DrawIndexedPrimitive cycles=5700123 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x159b14,NFSHP2.exe+0x13c613
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15153] hook_D8DrawPrimitiveUP cycles=13592514 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x1d461,NFSHP2.exe+0xd6fc3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15156] hook_D8DrawIndexedPrimitiveUP cycles=5265546 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15191] hook_D8SetTexture cycles=10687950 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x1536c0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15193] hook_D8BeginScene cycles=14339520 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x14da63,NFSHP2.exe+0x140009,NFSHP2.exe+0x31a6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15193] hook_D8DrawIndexedPrimitiveUP cycles=5847387 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15194] hook_D8DrawIndexedPrimitive cycles=6101160 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x159b14,NFSHP2.exe+0x13c613
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15197] hook_VB8Lock cycles=8359767 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15203] hook_D8DrawPrimitiveUP cycles=5738421 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15224] hook_IB8Lock cycles=6232005 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15235] hook_D8DrawPrimitiveUP cycles=11805222 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x1d461,NFSHP2.exe+0xd6fc3
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15235] hook_D8DrawIndexedPrimitiveUP cycles=7722782 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15238] hook_D8DrawIndexedPrimitive cycles=7139535 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x159b14,NFSHP2.exe+0x13c613
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15250] hook_D8BeginScene cycles=6877494 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x14da63,NFSHP2.exe+0x140009,NFSHP2.exe+0x31a6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15268] hook_IB8Lock cycles=6029400 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15288] hook_D8DrawPrimitiveUP cycles=5705739 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15291] hook_D8DrawIndexedPrimitive cycles=7413549 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15294] hook_D8DrawIndexedPrimitiveUP cycles=6046755 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15301] hook_D8BeginScene cycles=11402820 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x14da63,NFSHP2.exe+0x140009,NFSHP2.exe+0x31a6e
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15308] hook_IB8Lock cycles=11035967 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15332] hook_D8DrawIndexedPrimitive cycles=11148618 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x316f3,NFSHP2.exe+0x138e1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15332] hook_D8DrawIndexedPrimitiveUP cycles=7605351 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15334] hook_VB8Lock cycles=5656482 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15363] hook_IB8Lock cycles=5157438 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15370] hook_D8DrawIndexedPrimitiveUP cycles=11852120 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15371] hook_D8DrawIndexedPrimitive cycles=7880964 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3744f,NFSHP2.exe+0x390f0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15383] hook_D8DrawPrimitiveUP cycles=14697599 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15400] hook_IB8Lock cycles=9540024 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15412] hook_D8DrawIndexedPrimitiveUP cycles=6236529 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15422] hook_D8DrawIndexedPrimitive cycles=8814975 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15429] hook_VB8Lock cycles=14084226 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15429] hook_IB8Lock cycles=8732860 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15440] hook_D8DrawPrimitiveUP cycles=8521812 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x62db4,NFSHP2.exe+0x62e8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15452] hook_D8DrawIndexedPrimitiveUP cycles=12964107 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15455] hook_VB8Lock cycles=7045155 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160be0
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15455] hook_D8DrawIndexedPrimitive cycles=11991603 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x159b14,NFSHP2.exe+0x13c613
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15468] hook_D8DrawPrimitiveUP cycles=9163791 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x5fcd1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15469] hook_D8Present cycles=7824882 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15480] hook_IB8Lock cycles=5802186 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x161abc,NFSHP2.exe+0x159b14,NFSHP2.exe+0xce187
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15490] hook_D8Present cycles=8994882 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15476e,NFSHP2.exe+0x6546d,NFSHP2.exe+0x196266
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15491] hook_D8DrawIndexedPrimitive cycles=10306745 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x316f3,NFSHP2.exe+0x138e1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15493] hook_D8DrawIndexedPrimitiveUP cycles=370725966 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15524] hook_D8CreateVB cycles=5849162 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x160db1
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15526] hook_D8DrawIndexedPrimitive cycles=5966220 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x370c0,NFSHP2.exe+0x39063
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15526] hook_D8DrawPrimitiveUP cycles=8891337 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x6329d,NFSHP2.exe+0x195a6f
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15533] hook_D8DrawIndexedPrimitiveUP cycles=7385274 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15543] hook_IB8Lock cycles=7711899 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15561] hook_D8DrawPrimitiveUP cycles=5046327 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc8a,NFSHP2.exe+0x63128,NFSHP2.exe+0x66c8a
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15565] hook_IB8Lock cycles=7961850 hr=0x00000000 ustack_status=ok ustack=d3d8.dll+0x3d9fa,d3d8.dll+0x3e7ef,d3d8.dll+0x30388
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15565] hook_D8DrawIndexedPrimitiveUP cycles=13462917 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fcfb
+[pid=1384 born=134426570518750000 exe=NFSHP2.exe tid=1704 frame=15570] hook_D8DrawIndexedPrimitive cycles=5639946 hr=0x00000000 ustack_status=ok ustack=NFSHP2.exe+0x15fc39,NFSHP2.exe+0x3739b,NFSHP2.exe+0x3906c
