@@ -16,13 +16,15 @@ For example:
 
 ```text
 Game-Name/
-└── <y2kbox-commit-id>/
-    ├── README.md
-    ├── screenshots/
-    └── logs/
+├── README.md
+├── <y2kbox-commit-id>/
+│   ├── capture-file.log
+│   └── screenshot.png
+└── <another-y2kbox-commit-id>/
+    └── capture-file.log
 ```
 
-Use the full or short commit SHA consistently as the subdirectory name. Add a short README alongside the captures when context is useful, recording the guest configuration, game version, reproduction steps, and what each file shows.
+Use the full or short commit SHA consistently as each subdirectory name. Keep one README.md in the game/application directory for shared context, such as the guest configuration, game version, reproduction steps, and descriptions of the captures.
 
 Screenshots captured from OBS recordings belong here. The OBS video recordings themselves are not part of this archive.
 
