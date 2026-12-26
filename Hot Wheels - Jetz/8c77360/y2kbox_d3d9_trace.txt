@@ -1,0 +1,549 @@
+[pid=1720 vmtoolsd.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=208 JetzMenu.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=208 JetzMenu.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=00172b88 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x00400000 size=0x00495000 name=JetzMenu.exe
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x7C8F0000 size=0x000AE000 name=ntdll.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x7C800000 size=0x000F0000 name=kernel32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x733F0000 size=0x00153000 name=MSVBVM60.DLL
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x7E360000 size=0x00091000 name=USER32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77F10000 size=0x00049000 name=GDI32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77DC0000 size=0x000AB000 name=ADVAPI32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77E70000 size=0x00092000 name=RPCRT4.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77FE0000 size=0x00011000 name=Secur32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x774D0000 size=0x0013D000 name=ole32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77C00000 size=0x00058000 name=msvcrt.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77110000 size=0x0008B000 name=OLEAUT32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x6C180000 size=0x0007C000 name=y2kbox_gpu.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x5B2A0000 size=0x00038000 name=uxtheme.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x746F0000 size=0x0004C000 name=MSCTF.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x7E690000 size=0x000B0000 name=SXS.DLL
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x76FC0000 size=0x0007F000 name=CLBCATQ.DLL
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77040000 size=0x000C3000 name=COMRes.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77BF0000 size=0x00008000 name=VERSION.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x21580000 size=0x00032000 name=MCI32.OCX
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x76B30000 size=0x0002D000 name=WINMM.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x76390000 size=0x00049000 name=comdlg32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x5D5E0000 size=0x0009A000 name=COMCTL32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x7C9B0000 size=0x00818000 name=SHELL32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77F60000 size=0x00076000 name=SHLWAPI.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x773C0000 size=0x00103000 name=comctl32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x6C6A0000 size=0x00099000 name=dx7vb.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77BD0000 size=0x00015000 name=MSACM32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x73730000 size=0x0004B000 name=ddraw.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x73B90000 size=0x00006000 name=DCIMAN32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x76C20000 size=0x0002E000 name=WINTRUST.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77A70000 size=0x00095000 name=CRYPT32.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x77B10000 size=0x00012000 name=MSASN1.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x76C80000 size=0x00028000 name=IMAGEHLP.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x019D0000 size=0x002CA000 name=xpsp2res.dll
+[pid=208 JetzMenu.exe] mod-map(attach): base=0x68000000 size=0x00036000 name=rsaenh.dll
+[pid=208 JetzMenu.exe] DD7::SetCooperativeLevel(hwnd=000200cc flg=0x15) -> hr=0x00000000
+[pid=208 JetzMenu.exe] DD7::SetDisplayMode(640x480@16 hz=0 flg=0x0) -> hr=0x00000000
+[pid=208 JetzMenu.exe] mod-map(load): base=0x72CF0000 size=0x00009000 name=wdmaud.drv
+[pid=208 JetzMenu.exe] mod-map(load): base=0x77910000 size=0x000F4000 name=setupapi.dll
+[pid=208 JetzMenu.exe] mod-map(load): base=0x72CE0000 size=0x00008000 name=msacm32.drv
+[pid=208 JetzMenu.exe] mod-map(load): base=0x77BC0000 size=0x00007000 name=midimap.dll
+[pid=208 JetzMenu.exe] mod-map(load): base=0x73620000 size=0x00018000 name=mciavi32.dll
+[pid=208 JetzMenu.exe] mod-map(load): base=0x73B20000 size=0x00017000 name=AVIFIL32.DLL
+[pid=208 JetzMenu.exe] mod-map(load): base=0x73BD0000 size=0x00017000 name=iccvid.dll
+[pid=208 JetzMenu.exe] mod-map(mci): base=0x75E20000 size=0x00021000 name=MSVFW32.dll
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="AVIVideo" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\Animations\IntroAnim.avi") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STATUS flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STATUS flg=0x100) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_WINDOW flg=0x10002) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STATUS flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STATUS flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] mod-map(load): base=0x70E90000 size=0x00013000 name=asycfilt.dll
+[pid=208 JetzMenu.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=0018fa40 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=208 JetzMenu.exe] mod-map(load): base=0x732C0000 size=0x00005000 name=mscat32.dll
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_STATUS flg=0x102) -> err=0x00000101
+[pid=208 JetzMenu.exe] mod-map(load): base=0x622D0000 size=0x00009000 name=mciwave.dll
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="WaveAudio" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\Sounds\MenuTheme.wav") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_STATUS flg=0x102) -> err=0x00000101
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="WaveAudio" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\sounds\Msnbrief0.wav") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_STATUS flg=0x102) -> err=0x00000101
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="WaveAudio" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\Sounds\MenuTheme.wav") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=001921d8 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=584 BlackScreen.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=776 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1972 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=720 MattelJetz.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=720 MattelJetz.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=00155118 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x00400000 size=0x00068000 name=MattelJetz.exe
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x7C8F0000 size=0x000AE000 name=ntdll.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x7C800000 size=0x000F0000 name=kernel32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x73EE0000 size=0x0005C000 name=DSOUND.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77DC0000 size=0x000AB000 name=ADVAPI32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77E70000 size=0x00092000 name=RPCRT4.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77FE0000 size=0x00011000 name=Secur32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77C00000 size=0x00058000 name=msvcrt.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x774D0000 size=0x0013D000 name=ole32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77F10000 size=0x00049000 name=GDI32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x7E360000 size=0x00091000 name=USER32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77BF0000 size=0x00008000 name=VERSION.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x76B30000 size=0x0002D000 name=WINMM.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x73DA0000 size=0x000FE000 name=MFC42.DLL
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x5D5E0000 size=0x0009A000 name=COMCTL32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x00380000 size=0x00011000 name=MSVCIRT.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x76060000 size=0x00065000 name=MSVCP60.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x6C180000 size=0x0007C000 name=y2kbox_gpu.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x61EF0000 size=0x0000D000 name=MFC42LOC.DLL
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x5B2A0000 size=0x00038000 name=uxtheme.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x746F0000 size=0x0004C000 name=MSCTF.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x72270000 size=0x0002B000 name=DINPUT.DLL
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x68E80000 size=0x00009000 name=HID.DLL
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77910000 size=0x000F4000 name=SETUPAPI.DLL
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x76C20000 size=0x0002E000 name=WINTRUST.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77A70000 size=0x00095000 name=CRYPT32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x77B10000 size=0x00012000 name=MSASN1.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x76C80000 size=0x00028000 name=IMAGEHLP.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x10000000 size=0x0002C000 name=JetzIGHW.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x73730000 size=0x0004B000 name=DDRAW.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x73B90000 size=0x00006000 name=DCIMAN32.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x010B0000 size=0x002CA000 name=xpsp2res.dll
+[pid=720 MattelJetz.exe] mod-map(attach): base=0x68000000 size=0x00036000 name=rsaenh.dll
+[pid=720 MattelJetz.exe] mod-map(load): base=0x73910000 size=0x000D0000 name=D3DIM700.DLL
+[pid=720 MattelJetz.exe] DD7::QueryInterface(IID_IDirectDraw) -> hr=0x00000000 obj=0015a538
+[pid=720 MattelJetz.exe] DD7::QueryInterface(IID_IDirect3D7) -> hr=0x00000000 obj=00163140
+[pid=720 MattelJetz.exe] DD1::QueryInterface(IID_IDirectDraw7) -> hr=0x00000000 obj=0015a538
+[pid=720 MattelJetz.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=0015a538 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=720 MattelJetz.exe] mod-map(load): base=0x732C0000 size=0x00005000 name=mscat32.dll
+[pid=720 MattelJetz.exe] DD7::SetCooperativeLevel(hwnd=00050108 flg=0x813) -> hr=0x00000000
+[pid=720 MattelJetz.exe] DD7::SetDisplayMode(1024x768@16 hz=0 flg=0x0) -> hr=0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x21 caps=0x2218 0x0 bb=2 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00157698
+[pid=720 MattelJetz.exe] DDS7::GetAttachedSurface(self=00157698 pri=1 caps=0x4) -> hr=0x00000000 surf=00162da0
+[pid=720 MattelJetz.exe] DD7::QueryInterface(IID_IDirectDraw) -> hr=0x00000000 obj=00166fa8
+[pid=720 MattelJetz.exe] DD7::QueryInterface(IID_IDirect3D7) -> hr=0x00000000 obj=00163140
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x5 caps=0x804000 16384x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x8876017C surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x5 caps=0x800800 16384x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016a518
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x5 caps=0x800800 4891x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f708
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x5 caps=0x800800 231x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00170bf0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 65536x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00170ea0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 32x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00181138
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x24000 1024x768 bb=0 pf=0x400 fcc=0 bpp=16) -> hr=0x00000000 surf=00181340
+[pid=720 MattelJetz.exe] DDS7::GetAttachedSurface(self=00162da0 pri=0 caps=0x20000) -> hr=0x00000000 surf=00181340
+[pid=720 MattelJetz.exe] DDS7::Blt(self=00157698 pri=1 src=00000000 dst=NULL flg=0x400) -> 0x00000000
+[pid=720 MattelJetz.exe] DDS7::Flip(self=00157698 ovr=00000000 flg=0x1 cycles=6811389) -> 0x00000000
+[pid=720 MattelJetz.exe] mod-map(load): base=0x72CF0000 size=0x00009000 name=wdmaud.drv
+[pid=720 MattelJetz.exe] mod-map(load): base=0x72CE0000 size=0x00008000 name=msacm32.drv
+[pid=720 MattelJetz.exe] mod-map(load): base=0x77BC0000 size=0x00007000 name=midimap.dll
+[pid=720 MattelJetz.exe] mod-map(load): base=0x73EB0000 size=0x00004000 name=KsUser.dll
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 640x480 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018e648
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0018e648) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 508x330 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182ef0
+[pid=720 MattelJetz.exe] DDS7::Restore(self=00182ef0) -> 0x00000000
+[pid=720 MattelJetz.exe] DDS7::Flip(self=00157698 ovr=00000000 flg=0x1 cycles=266058) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x40 1024x768 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182ef0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 1024x768 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018e648
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0018e648) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196188
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001961a8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196fb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196fd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001d7f90
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001d7fb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001d7fd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001b7cb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001b7cd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001f7f78
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00183fa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00183fc0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00183fe0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0018b920
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0018be10
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00217fb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00217fd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8e0008
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a920008
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9200b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00238fd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a960090
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9600b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9600d0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a980f90
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a980fb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a980fd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a940b80
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a940ea8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a940f50
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9005c8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9008f0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a900c18
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a900f40
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a900fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0630
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0958
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0c80
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0fa8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8c0fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8809a0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a880cc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237008
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237330
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=00237658
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237980
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237ca8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237e50
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237ef8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00237fa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9050
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9378
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a96a0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a99c8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9cf0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9e98
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9f40
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=001a9fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0aee0090
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 160224x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00196168
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0af20090
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0af200b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9c0f78
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9c0f98
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 64x64 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 64x64 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b007310
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b047310
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b047330
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a1c2090
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9c0fb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9c0fd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b107388
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b147390
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b1473b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0adf0210
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0adf0230
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b16f398
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b16f3b8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 64x64 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 64x64 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b16f3d8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b087310
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b087330
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 476864x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a9e0108
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067fa8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b2abfe0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b217690
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b2176b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3abfd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b36bfb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b36bfd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b32bf98
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b46bfb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b46bfd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b32bfb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b1f7fe0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b47bfd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b32bfd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b1b7fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b1b7fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b42bfa8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b42bfc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 263264x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b067f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 326720x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b177fa8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 61408x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b177fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b127fc0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b127fe0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b127fc0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b167f98
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 640x480 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b127fc0
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0b127fc0) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 508x330 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b167fb8
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0b167fb8) -> 0x00000000
+[pid=720 MattelJetz.exe] DDS7::Flip(self=00157698 ovr=00000000 flg=0x1 cycles=425061) -> 0x00000000
+[pid=720 MattelJetz.exe] mod-map(load): base=0x62310000 size=0x00010000 name=mcicda.dll
+[pid=720 MattelJetz.exe] mod-map(mci): base=0x77BD0000 size=0x00015000 name=MSACM32.dll
+[pid=720 MattelJetz.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x3000 out_dev=1 type="" elem="") -> err=0x00000000
+[pid=720 MattelJetz.exe] MCI::SendCommandA(dev=1 msg=MCI_SET flg=0x400) -> err=0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 13344x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b127fc0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b0a7d70
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b0a7d90
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b0a7d70
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b0a7f38
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 8128x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b0a7d70
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b027800
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b0279a0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b027800
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b027cc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 8128x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b027800
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 70144x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b027f60
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b027fa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b027fc0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 96992x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0b027fa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a1d9df0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a1d9f90
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a1d9df0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a1d9fb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 61408x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a1d9df0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 6496x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a998f88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a998fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a998fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 6496x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a998fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 109664x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0afe7a30
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0afe7f10
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a9fcf60
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0afe7f10
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0afe7f30
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 5152x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0afe7f10
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbf68
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbf88
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x200005 caps=0x800800 5152x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a8dbf68
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x600001 caps=0x804000 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x80070057 surf=00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 640x480 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a8dbfc8
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0a8dbfc8) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x7 caps=0x840 508x330 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DDS7::Restore(self=0a8dbfe8) -> 0x00000000
+[pid=720 MattelJetz.exe] DDS7::Flip(self=00157698 ovr=00000000 flg=0x1 cycles=400452) -> 0x00000000
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0afa7f28
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0afa7fd0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ade8a50
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ade8d78
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ade8f20
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ade8fc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ade8fe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b2cba18
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b2cbd40
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30b288
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30b5b0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30b8d8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30bc00
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30bda8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30bdc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b30bde8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b34baa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b34bdc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b34bde8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b34be08
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b38b920
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b38bc48
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b38bdf0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 128x128 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b38be10
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba28210
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba28230
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba20df0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba20f98
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba20fb8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0ba20fd8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbaa0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbdc8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbde8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbe08
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbe28
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b3cbe48
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b40bdb0
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b40be58
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b44b710
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b44ba38
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x41 fcc=0 bpp=16) -> hr=0x00000000 surf=0b44bd60
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1000 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0b44be08
+[pid=720 MattelJetz.exe] DD7::CreateSurface(flg=0x1007 caps=0x1800 256x256 bb=0 pf=0x40 fcc=0 bpp=16) -> hr=0x00000000 surf=0a8dbfe8
+[pid=996 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=208 JetzMenu.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=001918e0 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1032 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="AVIVideo" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\Animations\Failure.avi") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_WINDOW flg=0x10002) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] DD7::SetCooperativeLevel(hwnd=00070104 flg=0x15) -> hr=0x00000000
+[pid=208 JetzMenu.exe] DD7::SetDisplayMode(640x480@16 hz=0 flg=0x0) -> hr=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_STATUS flg=0x102) -> err=0x00000101
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_STATUS flg=0x102) -> err=0x00000101
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2202 out_dev=1 type="WaveAudio" elem="C:\Program Files\Mattel Media\Hot Wheels\Jetz\Sounds\MenuTheme.wav") -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=0x080B flg=0x102) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_PLAY flg=0x1) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_STOP flg=0x2) -> err=0x00000000
+[pid=208 JetzMenu.exe] MCI::SendCommandA(dev=1 msg=MCI_CLOSE flg=0x2) -> err=0x00000000
