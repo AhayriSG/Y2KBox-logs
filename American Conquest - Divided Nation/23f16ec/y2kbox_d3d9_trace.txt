@@ -1,0 +1,96 @@
+[pid=1132 DMCR.EXE] DirectDrawCreate() -> hr=0x00000000 obj=0014e140 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x00400000 size=0x02959000 name=DMCR.EXE
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x7C8F0000 size=0x000AE000 name=ntdll.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x7C800000 size=0x000F0000 name=kernel32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77DC0000 size=0x000AB000 name=advapi32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77E70000 size=0x00092000 name=RPCRT4.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77FE0000 size=0x00011000 name=Secur32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x73730000 size=0x0004B000 name=ddraw.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x73B90000 size=0x00006000 name=DCIMAN32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77F10000 size=0x00049000 name=GDI32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x7E360000 size=0x00091000 name=USER32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77C00000 size=0x00058000 name=msvcrt.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x6CCF0000 size=0x0003B000 name=dplayx.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x76B30000 size=0x0002D000 name=WINMM.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x73EE0000 size=0x0005C000 name=dsound.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x774D0000 size=0x0013D000 name=ole32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77BF0000 size=0x00008000 name=VERSION.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x10000000 size=0x0021B000 name=dipserver.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x00380000 size=0x00048000 name=intExplorer.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x71AC0000 size=0x00009000 name=WSOCK32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x71AA0000 size=0x00017000 name=WS2_32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x71A90000 size=0x00008000 name=WS2HELP.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x02D60000 size=0x0003D000 name=iChat.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x7C9B0000 size=0x00818000 name=SHELL32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77F60000 size=0x00076000 name=SHLWAPI.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x003D0000 size=0x0001A000 name=wintab32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x0FFB0000 size=0x00045000 name=wow32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77B30000 size=0x00022000 name=appHelp.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x0F000000 size=0x000A7000 name=ntvdm.exe
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x76390000 size=0x00049000 name=comdlg32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x5D5E0000 size=0x0009A000 name=COMCTL32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x769B0000 size=0x000B4000 name=USERENV.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x30000000 size=0x0006D000 name=binkw32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x6C180000 size=0x00075000 name=y2kbox_gpu.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x773C0000 size=0x00103000 name=comctl32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x5B960000 size=0x00010000 name=tsappcmp.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x5B2A0000 size=0x00038000 name=uxtheme.dll
+[pid=1132 DMCR.EXE] DD1::QueryInterface(IID_IDirectDraw2) -> hr=0x00000000 obj=0014e370
+[pid=1132 DMCR.EXE] mod-map(load): base=0x72270000 size=0x0002B000 name=DINPUT.DLL
+[pid=1132 DMCR.EXE] DD1::SetCooperativeLevel(hwnd=00000000 flg=0x8) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::CreateSurface(flg=0x1 caps=0x200 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0014e370
+[pid=1132 DMCR.EXE] mod-map(load): base=0x76FC0000 size=0x0007F000 name=CLBCATQ.DLL
+[pid=1132 DMCR.EXE] mod-map(load): base=0x77910000 size=0x000F4000 name=setupapi.dll
+[pid=1132 DMCR.EXE] mod-map(load): base=0x76C20000 size=0x0002E000 name=WINTRUST.dll
+[pid=1132 DMCR.EXE] DD1::QueryInterface(IID_IDirectDraw7) -> hr=0x00000000 obj=00165d70
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x746F0000 size=0x0004C000 name=MSCTF.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77040000 size=0x000C3000 name=COMRes.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77110000 size=0x0008B000 name=OLEAUT32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77A70000 size=0x00095000 name=CRYPT32.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77B10000 size=0x00012000 name=MSASN1.dll
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x76C80000 size=0x00028000 name=IMAGEHLP.dll
+[pid=1132 DMCR.EXE] DirectDrawCreateEx() -> hr=0x00000000 obj=00165d70 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1132 DMCR.EXE] Direct3DCreate8 hooked via hotpatch (mod=6df40000)
+[pid=1132 DMCR.EXE] mod-map(load): base=0x6DF40000 size=0x00128000 name=D3D8.DLL
+[pid=1132 DMCR.EXE] mod-map(load): base=0x68000000 size=0x00036000 name=rsaenh.dll
+[pid=1132 DMCR.EXE] mod-map(load): base=0x6CC90000 size=0x0000C000 name=dpnhpast.dll
+[pid=1132 DMCR.EXE] mod-map(load): base=0x72CF0000 size=0x00009000 name=wdmaud.drv
+[pid=1132 DMCR.EXE] mod-map(load): base=0x72CE0000 size=0x00008000 name=msacm32.drv
+[pid=1132 DMCR.EXE] mod-map(load): base=0x77BC0000 size=0x00007000 name=midimap.dll
+[pid=1132 DMCR.EXE] DirectDrawCreate() -> hr=0x00000000 obj=0014e140 d3d9=00000000(h=0) d3d8=00000000(h=1)
+[pid=1132 DMCR.EXE] mod-map(attach): base=0x77BD0000 size=0x00015000 name=MSACM32.dll
+[pid=1172 vopl.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1132 DMCR.EXE] mod-map(load): base=0x73EB0000 size=0x00004000 name=KsUser.dll
+[pid=1132 DMCR.EXE] DirectDrawCreate() -> hr=0x00000000 obj=0015add8 d3d9=00000000(h=0) d3d8=00000000(h=1)
+[pid=1132 DMCR.EXE] DD1::SetCooperativeLevel(hwnd=00090102 flg=0x11) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::SetDisplayMode(1024x768@8 hz=0 flg=0x0) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::CreateSurface(flg=0x1 caps=0x200 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00168690
+[pid=1132 DMCR.EXE] DD1::CreatePalette(flg=0x4 nz=253) -> hr=0x00000000 pal=00159120
+[pid=1132 DMCR.EXE] DDS1::SetPalette(self=00168690 pal=00159120) -> 0x00000000
+[pid=1132 DMCR.EXE] mod-map(load): base=0x068A0000 size=0x0003E000 name=LF_Server.DLL
+[pid=1132 DMCR.EXE] mod-map(load): base=0x03C50000 size=0x00019000 name=GW_Server.DLL
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=256 nz=0) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1300 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1344 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=0) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=252) -> 0x00000000
+[pid=1132 DMCR.EXE] DDPal::SetEntries(pal=00159120 flg=0x0 start=0 cnt=255 nz=0) -> 0x00000000
+[pid=1132 DMCR.EXE] DD1::SetCooperativeLevel(hwnd=00090102 flg=0x11) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::SetDisplayMode(800x600@32 hz=0 flg=0x0) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::CreateSurface(flg=0x1 caps=0x200 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00168690
+[pid=1132 DMCR.EXE] DD1::SetCooperativeLevel(hwnd=00090102 flg=0x11) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::SetDisplayMode(1024x768@8 hz=0 flg=0x0) -> hr=0x00000000
+[pid=1132 DMCR.EXE] DD1::CreateSurface(flg=0x1 caps=0x200 0x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00168690
+[pid=1132 DMCR.EXE] DD1::CreatePalette(flg=0x4 nz=253) -> hr=0x00000000 pal=00151cf0
+[pid=1132 DMCR.EXE] DDS1::SetPalette(self=00168690 pal=00151cf0) -> 0x00000000
+[pid=1788 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=492 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
