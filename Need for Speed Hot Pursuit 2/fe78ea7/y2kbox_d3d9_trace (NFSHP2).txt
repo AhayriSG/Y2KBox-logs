@@ -1,7 +1,0 @@
-[pid=784 ~e5d141.tmp] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
-[pid=1540 NFSHP2.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=6df40000(h=1) ddraw=00000000(h=0)
-[pid=1540 NFSHP2.exe] Direct3DCreate8(sdk=220) -> 0014d060 (D3D8 API; see C:\y2kbox_d3d8_trace.txt)
-[pid=1388 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
-[pid=732 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
-[pid=1732 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
-[pid=1036 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
