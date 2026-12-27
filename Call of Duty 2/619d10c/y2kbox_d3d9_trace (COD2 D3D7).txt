@@ -1,0 +1,120 @@
+[pid=440 cod2sp_s.exe] Direct3DCreate9(sdk=32) -> 00085a20
+[pid=440 cod2sp_s.exe] GetAdapterIdentifier(ad=0 flg=0x0) -> 10DE:0045 NVIDIA GeForce 6800 GT (nv4_disp.dll)
+[pid=440 cod2sp_s.exe] Direct3DCreate9(sdk=32) -> 0008d020
+[pid=440 cod2sp_s.exe] GetDeviceCaps(ad=0 type=1) -> OK DevCaps=0x0019AEF0 Misc=0x001F48F2 Rast=0x07726191 Tex=0x0007ED47 TexOp=0x03FFFFFF MaxTex=4096x4096 Streams=16 Stride=256
+[pid=440 cod2sp_s.exe] GetDeviceCaps2(ad=0 type=1) VS=0xFFFE0300 MaxVSC=256 PS=0xFFFF0300 Decl=0x30F MRT=4 SRFilt=0x3000300 VS20=(0x1,24,32,4) PS20=(0x1F,24,32,4,512) MaxInst=(65535,65535) Slots30=(512,512)
+[pid=440 cod2sp_s.exe] CheckDeviceFormat FAIL(ad=0 type=1 afmt=21 usage=0x0 rtype=1 fmt=1094800211) -> 0x8876086A
+[pid=440 cod2sp_s.exe] CheckDeviceMultiSampleType(ad=0 type=1 fmt=21 win=0 ms=4) -> 0x8876086A (q=1)
+[pid=440 cod2sp_s.exe] CheckDeviceMultiSampleType(ad=0 type=1 fmt=21 win=0 ms=3) -> 0x8876086A (q=1)
+[pid=440 cod2sp_s.exe] CheckDeviceMultiSampleType(ad=0 type=1 fmt=21 win=0 ms=2) -> 0x8876086A (q=1)
+[pid=440 cod2sp_s.exe] CheckDeviceType(ad=0 type=1 disp=22 bb=21 win=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] CheckDeviceMultiSampleType(ad=0 type=1 fmt=21 win=0 ms=0) -> 0x00000000 (q=1)
+[pid=440 cod2sp_s.exe] GetDeviceCaps(ad=0 type=1) -> OK DevCaps=0x0019AEF0 Misc=0x001F48F2 Rast=0x07726191 Tex=0x0007ED47 TexOp=0x03FFFFFF MaxTex=4096x4096 Streams=16 Stride=256
+[pid=440 cod2sp_s.exe] GetDeviceCaps2(ad=0 type=1) VS=0xFFFE0300 MaxVSC=256 PS=0xFFFF0300 Decl=0x30F MRT=4 SRFilt=0x3000300 VS20=(0x1,24,32,4) PS20=(0x1F,24,32,4,512) MaxInst=(65535,65535) Slots30=(512,512)
+[pid=440 cod2sp_s.exe] CheckDeviceType(ad=0 type=1 disp=22 bb=21 win=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] CreateDevice(ad=0 type=1 beh=0x40 800x600 fmt=21 cnt=1 ms=0/0 swap=1 win=0 ds=0/75 flg=0x0 hz=60 pi=0x80000000) -> 0x00000000
+[pid=440 cod2sp_s.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=001036b8 d3d9=4fe30000(h=1) d3d8=00000000(h=0)
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x00400000 size=0x018C1A46 name=cod2sp_s.exe
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x7C8F0000 size=0x000AE000 name=ntdll.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x7C800000 size=0x000F0000 name=kernel32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77DC0000 size=0x000AB000 name=advapi32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77E70000 size=0x00092000 name=RPCRT4.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77FE0000 size=0x00011000 name=Secur32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77F10000 size=0x00049000 name=gdi32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x7E360000 size=0x00091000 name=USER32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x7C9B0000 size=0x00818000 name=shell32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77C00000 size=0x00058000 name=msvcrt.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77F60000 size=0x00076000 name=SHLWAPI.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x76B30000 size=0x0002D000 name=winmm.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x71AA0000 size=0x00017000 name=ws2_32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x71A90000 size=0x00008000 name=WS2HELP.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x4FE30000 size=0x001A6000 name=d3d9.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x6DF30000 size=0x00006000 name=d3d8thk.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77BF0000 size=0x00008000 name=VERSION.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x21100000 size=0x00064000 name=mss32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x6C180000 size=0x0007C000 name=y2kbox_gpu.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x773C0000 size=0x00103000 name=comctl32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x5D5E0000 size=0x0009A000 name=comctl32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x5B2A0000 size=0x00038000 name=uxtheme.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x746F0000 size=0x0004C000 name=MSCTF.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x10000000 size=0x005E0000 name=gfx_d3d_x86_s.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x73730000 size=0x0004B000 name=DDRAW.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x73B90000 size=0x00006000 name=DCIMAN32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x76C20000 size=0x0002E000 name=WINTRUST.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77A70000 size=0x00095000 name=CRYPT32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77B10000 size=0x00012000 name=MSASN1.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x76C80000 size=0x00028000 name=IMAGEHLP.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x19F40000 size=0x002CA000 name=xpsp2res.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x68000000 size=0x00036000 name=rsaenh.dll
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x26F00000 size=0x0002C000 name=mssmp3.asi
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x26400000 size=0x00039000 name=mssvoice.asi
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x22100000 size=0x00022000 name=mssa3d.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x22300000 size=0x0001B000 name=mssds3d.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x22600000 size=0x0001F000 name=mssdx7.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x1A410000 size=0x0002B000 name=msseax.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x22700000 size=0x00068000 name=mssrsx.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x22400000 size=0x00019000 name=msssoft.m3d
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x24100000 size=0x00021000 name=mssdsp.flt
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x73EE0000 size=0x0005C000 name=DSOUND.DLL
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x72CF0000 size=0x00009000 name=wdmaud.drv
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x77910000 size=0x000F4000 name=setupapi.dll
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x72CE0000 size=0x00008000 name=msacm32.drv
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x77BC0000 size=0x00007000 name=midimap.dll
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x73EB0000 size=0x00004000 name=KsUser.dll
+[pid=348 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1024 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=440 cod2sp_s.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=00102588 d3d9=4fe30000(h=1) d3d8=00000000(h=0)
+[pid=440 cod2sp_s.exe] mod-map(load): base=0x732C0000 size=0x00005000 name=mscat32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x774D0000 size=0x0013D000 name=ole32.dll
+[pid=440 cod2sp_s.exe] mod-map(attach): base=0x77BD0000 size=0x00015000 name=MSACM32.dll
+[pid=440 cod2sp_s.exe] DirectDrawCreateEx() -> hr=0x00000000 obj=00102478 d3d9=4fe30000(h=1) d3d8=00000000(h=0)
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=1,1,1 spec=0,0,0 amb=0,0,0 pos=0,0,0 dir=0,0,1 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.20262,0.20918,0.2243 spec=0,0,0 amb=0.082605,0.085426,0.091123 pos=0,0,0 dir=-0.19788,-0.51311,-0.8352 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0,0,0 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.21001,0.21638,0.23223 spec=0,0,0 amb=0.10989,0.11315,0.12087 pos=0,0,0 dir=-0.4148,-0.056208,-0.90818 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.455,0.455,0.455 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.22381,0.23072,0.24759 spec=0,0,0 amb=0.09874,0.10182,0.1084 pos=0,0,0 dir=-0.14539,-0.58476,-0.79807 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.11406,0.11406,0.11406 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.21752,0.22454,0.24068 spec=0,0,0 amb=0.10616,0.10947,0.11712 pos=0,0,0 dir=0.40158,-0.4124,-0.81771 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.19906,0.19906,0.19906 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.23002,0.23764,0.2548 spec=0,0,0 amb=0.11534,0.11889,0.1274 pos=0,0,0 dir=-0.028857,-0.34857,-0.93684 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.23234,0.23958,0.25729 spec=0,0,0 amb=0.11785,0.12148,0.13036 pos=0,0,0 dir=-0.0048442,-0.3495,-0.93692 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.229,0.23628,0.25374 spec=0,0,0 amb=0.11259,0.11613,0.12439 pos=0,0,0 dir=0.046773,-0.37641,-0.92527 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.20013,0.20645,0.22132 spec=0,0,0 amb=0.093408,0.096425,0.1031 pos=0,0,0 dir=-0.08432,-0.28328,-0.95532 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.042777,0.044173,0.047431 spec=0,0,0 amb=-0.010746,-0.011096,-0.011915 pos=0,0,0 dir=0.67913,0.7285,0.089856 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=2 type=3 diff=0.39321,0.39321,0.39321 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.18775,0.19356,0.20721 spec=0,0,0 amb=0.084328,0.087036,0.093027 pos=0,0,0 dir=-0.20666,-0.33002,-0.92107 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.19808,0.19808,0.19808 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.22884,0.23572,0.25307 spec=0,0,0 amb=0.10892,0.11215,0.12011 pos=0,0,0 dir=-0.13478,-0.31401,-0.9398 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.04168,0.042682,0.04603 spec=0,0,0 amb=-0.0093141,-0.0095379,-0.010286 pos=0,0,0 dir=0.70563,0.68736,-0.17211 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.20903,0.21532,0.232 spec=0,0,0 amb=0.080926,0.083385,0.089115 pos=0,0,0 dir=0.27864,-0.40765,-0.86958 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.074573,0.074573,0.074573 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.12554,0.12881,0.13553 spec=0,0,0 amb=0.083249,0.085445,0.089998 pos=0,0,0 dir=-0.9403,-0.31086,0.13856 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.23066,0.23066,0.23066 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.17295,0.17821,0.1913 spec=0,0,0 amb=0.075792,0.07811,0.083267 pos=0,0,0 dir=0.17816,-0.27266,-0.94547 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.11795,0.11795,0.11795 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.15371,0.1588,0.17052 spec=0,0,0 amb=0.062925,0.065003,0.069467 pos=0,0,0 dir=0.20805,-0.52642,-0.82438 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.24202,0.24202,0.24202 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.15988,0.16461,0.17572 spec=0,0,0 amb=0.079077,0.081418,0.086246 pos=0,0,0 dir=0.25206,-0.52709,-0.81157 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.24185,0.24185,0.24185 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.16203,0.16701,0.17849 spec=0,0,0 amb=0.074921,0.077297,0.082248 pos=0,0,0 dir=0.098855,-0.26884,-0.9581 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.20469,0.20469,0.20469 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.23157,0.23921,0.25635 spec=0,0,0 amb=0.10682,0.11019,0.11786 pos=0,0,0 dir=-0.22001,-0.46898,-0.85537 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.15863,0.16368,0.17343 spec=0,0,0 amb=0.067734,0.069631,0.073369 pos=0,0,0 dir=0.17695,-0.42117,-0.88955 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.21232,0.21895,0.23515 spec=0,0,0 amb=0.097586,0.10059,0.10753 pos=0,0,0 dir=0.36047,-0.56574,-0.74162 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.17164,0.1775,0.18934 spec=0,0,0 amb=0.054684,0.056774,0.060239 pos=0,0,0 dir=-0.30411,-0.70467,-0.64106 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.21117,0.21779,0.23373 spec=0,0,0 amb=0.066889,0.069102,0.073719 pos=0,0,0 dir=-0.52692,-0.45854,-0.71561 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.41234,0.41234,0.41234 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.21686,0.22381,0.24019 spec=0,0,0 amb=0.070969,0.073292,0.078176 pos=0,0,0 dir=-0.65871,-0.36877,-0.65583 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.18089,0.18658,0.1998 spec=0,0,0 amb=0.087849,0.090558,0.096243 pos=0,0,0 dir=-0.17389,-0.45753,-0.87202 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.36707,0.36707,0.36707 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.2068,0.21304,0.22768 spec=0,0,0 amb=0.090793,0.093289,0.099137 pos=0,0,0 dir=-0.4497,-0.39804,-0.79959 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.073581,0.073581,0.073581 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.19505,0.20114,0.21605 spec=0,0,0 amb=0.094033,0.096918,0.10358 pos=0,0,0 dir=0.15141,-0.5163,-0.84292 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.30597,0.30597,0.30597 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.19543,0.20126,0.21492 spec=0,0,0 amb=0.092791,0.095011,0.10037 pos=0,0,0 dir=-0.51591,-0.37078,-0.77224 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.40112,0.40112,0.40112 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=0 type=3 diff=0.19133,0.19726,0.2104 spec=0,0,0 amb=0.097173,0.099789,0.1059 pos=0,0,0 dir=-0.23257,-0.39938,-0.8868 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=440 cod2sp_s.exe] Dev::SetLight(idx=1 type=3 diff=0.42316,0.42316,0.42316 spec=0,0,0 amb=0.046471,0.04902,0.05 pos=0,0,0 dir=-0.40451,0.70063,-0.58779 range=0 falloff=0 att=0,0,0 theta=0 phi=0) -> 0x00000000
+[pid=1216 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1128 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
