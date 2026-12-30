@@ -1,0 +1,457 @@
+[pid=480 clokspl.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=1836 midtown.ICD] DirectDrawCreate() -> hr=0x00000000 obj=0015d698 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1836 midtown.ICD] mod-map(attach): base=0x00400000 size=0x00316000 name=midtown.ICD
+[pid=1836 midtown.ICD] mod-map(attach): base=0x7C8F0000 size=0x000AE000 name=ntdll.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x7C800000 size=0x000F0000 name=kernel32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x7E360000 size=0x00091000 name=USER32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77F10000 size=0x00049000 name=GDI32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76370000 size=0x0001D000 name=IMM32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77DC0000 size=0x000AB000 name=ADVAPI32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77E70000 size=0x00092000 name=RPCRT4.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77FE0000 size=0x00011000 name=Secur32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x73730000 size=0x0004B000 name=DDRAW.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x73B90000 size=0x00006000 name=DCIMAN32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77C00000 size=0x00058000 name=msvcrt.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x72270000 size=0x0002B000 name=DINPUT.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76B30000 size=0x0002D000 name=WINMM.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x73EE0000 size=0x0005C000 name=DSOUND.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x774D0000 size=0x0013D000 name=ole32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77BF0000 size=0x00008000 name=VERSION.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x6CCF0000 size=0x0003B000 name=DPLAYX.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x7C9B0000 size=0x00818000 name=SHELL32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77F60000 size=0x00076000 name=SHLWAPI.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x5D0A0000 size=0x00026000 name=ShimEng.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x71670000 size=0x00074000 name=AcLayers.DLL
+[pid=1836 midtown.ICD] mod-map(attach): base=0x769B0000 size=0x000B4000 name=USERENV.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x72FD0000 size=0x00026000 name=WINSPOOL.DRV
+[pid=1836 midtown.ICD] mod-map(attach): base=0x5A780000 size=0x001CA000 name=AcGenral.DLL
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77110000 size=0x0008B000 name=OLEAUT32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77BD0000 size=0x00015000 name=MSACM32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x5B2A0000 size=0x00038000 name=UxTheme.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x715C0000 size=0x00042000 name=AcSpecfc.DLL
+[pid=1836 midtown.ICD] mod-map(attach): base=0x71B10000 size=0x00012000 name=MPR.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76BE0000 size=0x0000B000 name=PSAPI.DLL
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76390000 size=0x00049000 name=comdlg32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x5D5E0000 size=0x0009A000 name=COMCTL32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x71AA0000 size=0x00017000 name=WS2_32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x71A90000 size=0x00008000 name=WS2HELP.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x6C180000 size=0x00085000 name=y2kbox_gpu.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x773C0000 size=0x00103000 name=comctl32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x746F0000 size=0x0004C000 name=MSCTF.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x011E0000 size=0x0002C000 name=dplayerx.dll
+[pid=1836 midtown.ICD] DD1::QueryInterface(IID_IDirectDraw4) -> hr=0x00000000 obj=0015d948
+[pid=1836 midtown.ICD] mod-map(load): base=0x732C0000 size=0x00005000 name=mscat32.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x76C20000 size=0x0002E000 name=wintrust.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x021B0000 size=0x002CA000 name=xpsp2res.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x68000000 size=0x00036000 name=rsaenh.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x6FF90000 size=0x00055000 name=netapi32.dll
+[pid=1836 midtown.ICD] DirectDrawCreate() -> hr=0x00000000 obj=00189e20 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77A70000 size=0x00095000 name=CRYPT32.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77B10000 size=0x00012000 name=MSASN1.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76C80000 size=0x00028000 name=IMAGEHLP.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76270000 size=0x00013000 name=cryptnet.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x722A0000 size=0x00005000 name=SensApi.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x4D4C0000 size=0x00059000 name=WINHTTP.dll
+[pid=1836 midtown.ICD] mod-map(attach): base=0x76F50000 size=0x0002C000 name=WLDAP32.dll
+[pid=1836 midtown.ICD] DD1::QueryInterface(IID_IDirectDraw4) -> hr=0x00000000 obj=00185f90
+[pid=1836 midtown.ICD] mod-map(load): base=0x75E20000 size=0x00021000 name=MSVFW32.DLL
+[pid=1836 midtown.ICD] mod-map(load): base=0x72CF0000 size=0x00009000 name=wdmaud.drv
+[pid=1836 midtown.ICD] mod-map(load): base=0x77910000 size=0x000F4000 name=setupapi.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x72CE0000 size=0x00008000 name=msacm32.drv
+[pid=1836 midtown.ICD] mod-map(load): base=0x77BC0000 size=0x00007000 name=midimap.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x73620000 size=0x00018000 name=mciavi32.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x73B20000 size=0x00017000 name=AVIFIL32.DLL
+[pid=1836 midtown.ICD] mod-map(load): base=0x76FC0000 size=0x0007F000 name=CLBCATQ.DLL
+[pid=1836 midtown.ICD] mod-map(load): base=0x73840000 size=0x000C4000 name=ir50_32.dll
+[pid=1836 midtown.ICD] DirectDrawCreate() -> hr=0x00000000 obj=0016f310 d3d9=00000000(h=0) d3d8=00000000(h=0)
+[pid=1836 midtown.ICD] mod-map(attach): base=0x77040000 size=0x000C3000 name=COMRes.dll
+[pid=1836 midtown.ICD] DD1::QueryInterface(IID_IDirectDraw4) -> hr=0x00000000 obj=00180678
+[pid=1836 midtown.ICD] DD4::SetCooperativeLevel(hwnd=000c00ee flg=0x13) -> hr=0x00000000
+[pid=1836 midtown.ICD] DD4::SetDisplayMode(640x480@16 hz=0 flg=0x0) -> hr=0x00000000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x21 caps=0x2218 0x0 bb=1 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f310
+[pid=1836 midtown.ICD] DDS4::GetAttachedSurface(self=0016f310 pri=1 caps=0x2004) -> hr=0x00000000 surf=00189ce0
+[pid=1836 midtown.ICD] mod-map(load): base=0x68E80000 size=0x00009000 name=HID.DLL
+[pid=1836 midtown.ICD] DD4::SetDisplayMode(640x480@16 hz=0 flg=0x0) -> hr=0x00000000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x21 caps=0x2218 0x0 bb=1 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f310
+[pid=1836 midtown.ICD] DDS4::GetAttachedSurface(self=0016f310 pri=1 caps=0x2004) -> hr=0x00000000 surf=00189ce0
+[pid=1836 midtown.ICD] DD4::CreatePalette(flg=0x44 nz=0) -> hr=0x00000000 pal=0018e3c0
+[pid=1836 midtown.ICD] mod-map(load): base=0x6DEB0000 size=0x00071000 name=D3DIM.DLL
+[pid=1836 midtown.ICD] DD4::QueryInterface(IID_IDirectDraw) -> hr=0x00000000 obj=00190a58
+[pid=1836 midtown.ICD] DD4::QueryInterface(IID_IDirectDraw4) -> hr=0x00000000 obj=00180678
+[pid=1836 midtown.ICD] DD4::QueryInterface(IID_IDirect3D) -> hr=0x00000000 obj=001b7980
+[pid=1836 midtown.ICD] DD4::QueryInterface(IID_IDirect3D3) -> hr=0x00000000 obj=001b7988
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x1007 caps=0x24000 640x480 bb=0 pf=0x400 fcc=0 bpp=16) -> hr=0x00000000 surf=00190a58
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x804000 16384x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x8876017C surf=00000000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x800800 16384x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018b808
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x804000 65536x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x8007000E surf=00000000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x800800 65536x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001900a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x800800 3487x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018de50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x5 caps=0x800800 231x0 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9d08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x40 256x96 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b98c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x40 256x96 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b98c0
+[pid=1836 midtown.ICD] DDS4::Blt(self=0016f310 pri=1 src=00000000 dst=NULL flg=0x1000400) -> 0x00000000
+[pid=1836 midtown.ICD] mod-map(load): base=0x62310000 size=0x00010000 name=mcicda.dll
+[pid=1836 midtown.ICD] MCI::SendCommandA(dev=0 msg=MCI_OPEN flg=0x2000 out_dev=1 type="cdaudio" elem="") -> err=0x00000000
+[pid=1836 midtown.ICD] MCI::SendCommandA(dev=1 msg=MCI_STATUS flg=0x100) -> err=0x00000000
+[pid=1836 midtown.ICD] MCI::SendCommandA(dev=1 msg=MCI_SET flg=0x400) -> err=0x00000000
+[pid=1836 midtown.ICD] mod-map(load): base=0x73EB0000 size=0x00004000 name=KsUser.dll
+[pid=1836 midtown.ICD] mod-map(load): base=0x02EC0000 size=0x00010000 name=MMLANG.DLL
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 248x12 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017f258
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 248x12 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9978
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 640x480 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017f828
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 320x34 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9920
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 320x96 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00180548
+[pid=1836 midtown.ICD] DDS4::BltFast(self=00189ce0 pri=0 bb=1 xy=0,0 src=0017f828 tr=0x10) -> 0x00000000
+[pid=1836 midtown.ICD] DDS4::Flip(self=0016f310 ovr=00000000 flg=0x1 cycles=401544) -> 0x00000000
+[pid=1836 midtown.ICD] DDS4::BltFast(self=00189ce0 pri=0 bb=1 xy=0,0 src=0017f828 tr=0x10) -> 0x00000000
+[pid=1836 midtown.ICD] DDS4::Flip(self=0016f310 ovr=00000000 flg=0x1 cycles=254553) -> 0x00000000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 640x480 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017f068
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 64x48 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017ffc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 64x48 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00181138
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 28x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017ffc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 28x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00181138
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 100x145 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017ffc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 22x69 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00181138
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 25x93 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182f78
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 24x81 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018f6e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 49x135 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6cc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 232x136 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001903d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 232x136 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00188788
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 232x136 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00184790
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 174x88 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017ee60
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 215x8031 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b98e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 59x112 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9a78
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 160x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9a38
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 160x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b99b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x54 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b99b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9900
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad318
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 232x192 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9720
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b78b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b97d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017e480
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9880
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 13x36 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b00
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 13x36 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b98a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 270x64 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9a58
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 50x50 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b40
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b20
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae780
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8dc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba198
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b60
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9d90
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9e30
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9df0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9e10
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9e50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9e70
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9ec0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 251x68 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9f80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9b20
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9ef8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9fa0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 216x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9fc0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba030
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba050
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x75 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba070
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x75 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba090
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x4 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba0b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x1 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba800
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba050
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 500x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba030
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 185x148 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba7e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 263x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba840
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba820
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba880
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba860
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba950
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba988
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 240x48 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba6a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 26x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba6e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 123x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba6c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 12x25 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba748
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 12x25 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba788
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 26x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba768
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 123x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001baa18
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 26x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba9f8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 102x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001baa38
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 211x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba220
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba260
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba240
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba2a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba280
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba2e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba2c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba348
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba380
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba450
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3050
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2d08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001c0af8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba138
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 148x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001877d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 240x128 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018bcd0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019c8a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 42x31 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00170100
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 42x31 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fba0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 247x62 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f938
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 204x88 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016ffa8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f278
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 210x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016eab8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 210x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4910
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 261x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4910
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 261x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019a2a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 261x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b89b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 261x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00196a38
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 261x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001912b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 256x72 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016e118
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x131 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9170
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x131 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9108
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9170
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9108
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b90c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b97a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b9740
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00175b30
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f508
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 328x16 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f750
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 6x6 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f970
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 6x6 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fc00
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 15x64 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fe90
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 15x64 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00170378
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00170328
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad050
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 291x148 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00189e20
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 291x148 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00186870
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 291x148 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00185f90
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 177x216 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00188f30
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 82x144 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00189480
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x152 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0017e910
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018f450
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182638
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00191460
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00195d80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00199860
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8d20
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018c880
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00183dc8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018ade8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00184608
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00180b68
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af5c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x21 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00187648
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x21 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00185108
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00191000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00184360
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001940c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00186d28
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00193848
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00195280
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00193240
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00196748
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00194588
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00197b80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001949f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00197030
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00184608
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001981c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001962c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00199580
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00197a90
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019ab50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00197848
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019a950
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00199e58
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b84f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019ae70
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0019b850
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8e08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7e48
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018ac40
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0015d698
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0015ab20
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018eef8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018b328
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018cfd0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=02faafe0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b38e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3900
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3920
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016a4c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018f450
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182638
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00191460
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016a4e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0018f450
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00182638
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00191460
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 194x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016a4e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016a500
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b07b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b07d0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b07f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b74d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b74f8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7518
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2ec0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2ee0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 228x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2f00
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b77b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b77d0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b77f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x75 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7a48
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x75 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7a68
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7a88
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b87c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b87e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8800
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac7b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 196x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac7d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac7f8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2d50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2d70
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2d90
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ab668
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ab688
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ab6a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af3d0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af3f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af410
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b7fe0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8000
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b8020
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f3c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f3e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f400
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac278
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac298
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ac2b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001e5b10
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001e5b30
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001e5b50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001e5b70
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b34e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3500
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3520
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3540
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aefd0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aeff0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af010
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af030
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aede8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aee08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aee28
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001aee48
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0024ff80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0024ffa0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0024ffc0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0024ffe0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00172678
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00172698
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001726b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001726d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b57c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b57e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b5800
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b5820
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b2980
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b29a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b29c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b29e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af508
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af528
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af548
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001af568
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001fbc18
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001fbc38
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001fbc58
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001fbc78
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ace68
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ace88
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001acea8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001acec8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b5ff8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6018
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6038
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6058
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 110x124 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6078
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00157790
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 226x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001577b0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 126x8 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001577d0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 20x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001577f0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=00157810
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 212x110 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fc38
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 16x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fc58
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 127x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fc78
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 26x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fc98
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 127x14 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fcb8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 171x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad6f8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad718
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad738
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x19 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad758
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ad778
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f788
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f7a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f7c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f7e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f808
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f9a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f9c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016f9e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 172x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fa08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 240x128 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fa28
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 170x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ff60
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 170x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ff80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 18x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ff80
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 392x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ffa0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 392x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ffc0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 230x120 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ffc0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 230x120 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0305ffe0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 416x131 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fcf0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 142x120 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fd10
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 230x120 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fd30
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 162x88 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fd50
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x148 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=0016fd70
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba5c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 205x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba5e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 205x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba608
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 205x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba628
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 150x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ba648
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 150x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b43e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 150x90 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4408
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x190 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4428
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 86x190 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4448
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b4468
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x21 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b0a88
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b0aa8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b0ac8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 150x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b0ae8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b0b08
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x21 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3688
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b36a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b36c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 152x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b36e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 101x280 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b3708
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 336x126 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae1b8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 349x24 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae1d8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 300x225 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae1f8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 218x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae218
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 218x18 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae238
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 79x140 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001ae238
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 79x140 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001bc7a8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 400x76 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001bc7c8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 79x140 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001bc7e8
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 400x330 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001bc808
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001bc828
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6540
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6560
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b6580
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b65a0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b65c0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=001b65e0
+[pid=1836 midtown.ICD] DD4::CreateSurface(flg=0x7 caps=0x800 168x20 bb=0 pf=0x0 fcc=0 bpp=0) -> hr=0x00000000 surf=189e0fa0
+[pid=1836 midtown.ICD] CK-COMPAT DD4::CreateSurface R5G6B5+CK->A1R5G5B5 256x256 mips=9 ck=0x0..0x0 surf=18feb7b8
+[pid=200 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
+[pid=160 verclsid.exe] attach_diag hooks=0x1F7 d3d9=00000000(h=0) d3d8=00000000(h=0) ddraw=00000000(h=0)
